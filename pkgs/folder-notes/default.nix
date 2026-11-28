@@ -17,7 +17,10 @@ pkgs.buildNpmPackage rec {
 
   npmDepsHash = "sha256-BdOYMi6cT3CMo2R2LNaJpNn51ySBzAPG3YJr73kmk4Y=";
 
-  npmFlags = ["--ignore-scripts"];
+  npmFlags = [
+    "--ignore-scripts"
+    "--legacy-peer-deps"
+  ];
 
   npmBuildScript = "fn-build";
 
